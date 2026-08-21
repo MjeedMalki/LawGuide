@@ -1,8 +1,7 @@
 import os
 from embedchain import App
 
-# Replace this with your OpenAI key
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = ""
 
 
 app = App()
